@@ -1,4 +1,4 @@
-package com.banking.discoveryservice;
+package com.banking.discovery;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
